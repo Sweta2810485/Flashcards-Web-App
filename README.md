@@ -1,1 +1,8 @@
 # Flashcards-Web-App
+This project is created using the Python programming language and the Django framework. Django provides a well-structured way to build web applications, which helps developers develop projects faster and in an organized manner. 
+
+The manage.py file is an important part of the Django project. It is used to run and control the application during development. With the help of this file, developers can start the server, update the database, create admin users, and perform other project-related tasks. Inside this file, a main() function is defined that loads the project settings and runs Django commands. This file makes it easy to manage the project without dealing with complex internal configurations.
+
+The db.sqlite3 file is the database used in this project. It is based on SQLite, which is a simple, lightweight, and file-based database. This file stores all the project data such as user details, admin information, and other application records. Django uses its ORM feature to interact with the database, which allows developers to work with data using Python code instead of writing SQL queries. This makes data handling simpler and more secure.
+
+Overall, the project follows Django’s MVT (Model-View-Template) architecture. The database represents the Model part, where data is stored and managed, while the manage.py file helps in running and maintaining the project. Django handles most of the backend work automatically, allowing developers to focus on building application features. This structure makes the project easy to learn, manage, and scale, especially for beginners and academic use.
